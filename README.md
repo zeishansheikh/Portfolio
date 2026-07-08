@@ -49,12 +49,3 @@ The portfolio includes the following sections:
 | Drag | Rotate the cube |
 | Scramble button | Random cube state |
 | Solve button | Automatically solve cube |
-
----
-
-## 🚀 Getting Started
-If you use this project, please give credit.
-Clone the repository:
-
-```bash
-git clone https://github.com/Brahmpreett/rubikscube.git
