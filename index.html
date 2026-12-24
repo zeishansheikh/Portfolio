@@ -2376,7 +2376,7 @@
         <div class="hackathon-container up">
             <div class="hackathon-card">
                 <div class="hackathon-left">
-                    <div class="h-badge">💡 Featured Project</div>
+                    <div class="h-badge"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#f5c518" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;margin-right:6px"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.4 1 2.3h6c0-.9.4-1.8 1-2.3A7 7 0 0 0 12 2z"/></svg>Featured Project</div>
                     <h3 class="h-title">MedLink</h3>
                     <p class="h-date">12 May 2026</p>
                     <p class="h-desc">
@@ -3058,7 +3058,7 @@
             const toast = document.createElement('div');
             toast.className = `toast toast-${type}`;
             
-            const icon = type === 'success' ? '✅' : '❌';
+            const icon = type === 'success' ? '\u2713' : '\u2715';
             toast.innerHTML = `
                 <span class="toast-icon">${icon}</span>
                 <span class="toast-message">${message}</span>
